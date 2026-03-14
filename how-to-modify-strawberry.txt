@@ -1,0 +1,19 @@
+To remove tabbar sidebar:
+	In mainwindow.cpp
+		add ui_->tabs->tabBar()->hide();
+			beneath
+		ui_->setupUi(this);
+
+For alternative to strawberry image:
+	Change the strawberry-faded.png file to whatever you want
+	Make sure to resize it so that it matches 512x512 resolution
+
+To remove the strawberry image altogether:
+	in strawberry.css
+	Change
+		#playlist[default_background_enabled = "true"] {
+			to
+		#playlist[default_background_enabled = "false"] {
+	If this does not work, play around trying to remove references
+	to the strawberry-faded.png file and instances of its rendering
+	

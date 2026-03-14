@@ -1,0 +1,21 @@
+There will probably be issues building...you need to make sure that
+cmake is installed and built and that all dependencies for the
+strawberry application are installed on the system
+
+cd into strawberry folder
+
+rm -rf build
+
+cmake -S . -B build \
+-DENABLE_AUDIOCD=OFF \
+-DENABLE_MTP=OFF \
+-DENABLE_GPOD=OFF \
+-DENABLE_IMOBILEDEVICE=OFF \
+-DENABLE_EBUR128=OFF \
+-DENABLE_STREAMTAGREADER=OFF
+
+cmake --build build -j$(nproc)
+
+cmake --build build --parallel $(nproc)
+
+sudo cmake --install build
