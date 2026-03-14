@@ -1,0 +1,36 @@
+<RCC>
+  <qresource prefix="/i18n">
+    <file alias="strawberry_ca_ES.qm">/home/andrew/Code/Music/strawberry/build/data/strawberry_ca_ES.qm</file>
+    <file alias="strawberry_cs_CZ.qm">/home/andrew/Code/Music/strawberry/build/data/strawberry_cs_CZ.qm</file>
+    <file alias="strawberry_de_DE.qm">/home/andrew/Code/Music/strawberry/build/data/strawberry_de_DE.qm</file>
+    <file alias="strawberry_el_CY.qm">/home/andrew/Code/Music/strawberry/build/data/strawberry_el_CY.qm</file>
+    <file alias="strawberry_el_GR.qm">/home/andrew/Code/Music/strawberry/build/data/strawberry_el_GR.qm</file>
+    <file alias="strawberry_en_US.qm">/home/andrew/Code/Music/strawberry/build/data/strawberry_en_US.qm</file>
+    <file alias="strawberry_es_AR.qm">/home/andrew/Code/Music/strawberry/build/data/strawberry_es_AR.qm</file>
+    <file alias="strawberry_es_ES.qm">/home/andrew/Code/Music/strawberry/build/data/strawberry_es_ES.qm</file>
+    <file alias="strawberry_es_MX.qm">/home/andrew/Code/Music/strawberry/build/data/strawberry_es_MX.qm</file>
+    <file alias="strawberry_et_EE.qm">/home/andrew/Code/Music/strawberry/build/data/strawberry_et_EE.qm</file>
+    <file alias="strawberry_fi_FI.qm">/home/andrew/Code/Music/strawberry/build/data/strawberry_fi_FI.qm</file>
+    <file alias="strawberry_fr_BE.qm">/home/andrew/Code/Music/strawberry/build/data/strawberry_fr_BE.qm</file>
+    <file alias="strawberry_fr_FR.qm">/home/andrew/Code/Music/strawberry/build/data/strawberry_fr_FR.qm</file>
+    <file alias="strawberry_hu_HU.qm">/home/andrew/Code/Music/strawberry/build/data/strawberry_hu_HU.qm</file>
+    <file alias="strawberry_id_ID.qm">/home/andrew/Code/Music/strawberry/build/data/strawberry_id_ID.qm</file>
+    <file alias="strawberry_is_IS.qm">/home/andrew/Code/Music/strawberry/build/data/strawberry_is_IS.qm</file>
+    <file alias="strawberry_it_IT.qm">/home/andrew/Code/Music/strawberry/build/data/strawberry_it_IT.qm</file>
+    <file alias="strawberry_ja_JP.qm">/home/andrew/Code/Music/strawberry/build/data/strawberry_ja_JP.qm</file>
+    <file alias="strawberry_ko_KR.qm">/home/andrew/Code/Music/strawberry/build/data/strawberry_ko_KR.qm</file>
+    <file alias="strawberry_nb_NO.qm">/home/andrew/Code/Music/strawberry/build/data/strawberry_nb_NO.qm</file>
+    <file alias="strawberry_nl_NL.qm">/home/andrew/Code/Music/strawberry/build/data/strawberry_nl_NL.qm</file>
+    <file alias="strawberry_pl_PL.qm">/home/andrew/Code/Music/strawberry/build/data/strawberry_pl_PL.qm</file>
+    <file alias="strawberry_pt_BR.qm">/home/andrew/Code/Music/strawberry/build/data/strawberry_pt_BR.qm</file>
+    <file alias="strawberry_ru_RU.qm">/home/andrew/Code/Music/strawberry/build/data/strawberry_ru_RU.qm</file>
+    <file alias="strawberry_sv_SE.qm">/home/andrew/Code/Music/strawberry/build/data/strawberry_sv_SE.qm</file>
+    <file alias="strawberry_tr_CY.qm">/home/andrew/Code/Music/strawberry/build/data/strawberry_tr_CY.qm</file>
+    <file alias="strawberry_tr_TR.qm">/home/andrew/Code/Music/strawberry/build/data/strawberry_tr_TR.qm</file>
+    <file alias="strawberry_uk_UA.qm">/home/andrew/Code/Music/strawberry/build/data/strawberry_uk_UA.qm</file>
+    <file alias="strawberry_vi_VN.qm">/home/andrew/Code/Music/strawberry/build/data/strawberry_vi_VN.qm</file>
+    <file alias="strawberry_zh_CN.qm">/home/andrew/Code/Music/strawberry/build/data/strawberry_zh_CN.qm</file>
+    <file alias="strawberry_zh_TW.qm">/home/andrew/Code/Music/strawberry/build/data/strawberry_zh_TW.qm</file>
+  </qresource>
+</RCC>
+

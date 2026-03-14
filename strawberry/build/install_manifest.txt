@@ -1,0 +1,7 @@
+/usr/local/bin/strawberry
+/usr/local/share/icons/hicolor/48x48/apps/strawberry.png
+/usr/local/share/icons/hicolor/64x64/apps/strawberry.png
+/usr/local/share/icons/hicolor/128x128/apps/strawberry.png
+/usr/local/share/applications/org.strawberrymusicplayer.strawberry.desktop
+/usr/local/share/metainfo/org.strawberrymusicplayer.strawberry.appdata.xml
+/usr/local/share/man/man1/strawberry.1
